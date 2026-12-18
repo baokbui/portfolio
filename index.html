@@ -1,237 +1,83 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="description" content="A portfolio showcasing Khoi's projects and skills.">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="styles.css">
-        <script src="script.js" defer></script>
-        <title>Bao Khoi Bui</title>
-    </head>
-    <body>
-        <!-- HEADER -->
-        <header class="header">
-            <h1 style="margin: 0; font-size: 1.25rem; font-weight: 600; letter-spacing: -0.5px;">Bao Khoi Bui</h1>
-            <nav class="nav-center">
-                <p><a href="#about">About</a></p>
-                <p><a href="#edu-tech-cert">Education & Skills</a></p>
-                <p><a href="#experience">Experience</a></p>
-                <p><a href="#projects">Projects</a></p>
-            </nav>
-            <a id="nav-contact" href="#contact">Contact Me</a>
-        </header>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khoi Bui — Software Engineer</title>
+<meta name="description" content="Khoi Bui's engineering portfolio. Explore a C++ interpreter, a Roblox tower defense game and full-stack applications.">
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="brand" href="#top">Khoi Bui</a>
+<nav id="links" aria-label="Main"><a href="#top">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a></nav>
+<button id="theme" aria-label="Switch to dark mode"><svg viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></button>
+<a class="contact" href="#contact">Contact me ↗</a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="links">☰</button>
+</div></header>
+<main>
+<div class="intro"><div class="wrap hero">
+<div>
+<small><i></i> Open to software engineering internships</small>
+<h1>Hi, I’m <em>Khoi</em></h1>
+<h2>Software Engineer</h2>
+<p>I build full-stack apps, make games, and explore how programming languages work under the hood. I’m pursuing an M.S. in Software Engineering at UHCL.</p>
+<div class="actions"><a class="primary" href="#projects">View projects ↓</a><a class="outline" href="assets/Khoi-Bui-Resume.pdf?v=0a847591" download>Download résumé <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a></div>
+<div class="social">
+<a href="https://github.com/baokbui"><img src="assets/icons/github.svg" alt="">GitHub</a>
+<a href="https://linkedin.com/in/baokbui"><img src="assets/icons/linkedin.svg" alt="">LinkedIn</a>
+<a href="mailto:khoibui0224@gmail.com"><img src="assets/icons/mail.svg" alt="">Email</a>
+</div></div>
+<figure><img src="assets/images/me.jpg" alt="Khoi Bui on a boat in the mountains"></figure>
+</div></div>
+<section class="wrap" id="projects">
+<div class="row"><h2>Featured projects<em>.</em></h2><a href="https://github.com/baokbui">More on GitHub ↗</a></div>
+<div class="grid">
+<article>
+<div class="art code"><pre><b>example.py</b>
 
-        <!-- ABOUT -->
-        <section class="about-container" id="about">
-            <div class="about">
-                <p>Hi, I'm Khoi!</p>
-                <h1>Software Developer</h1>
-                <p>I'm a CS grad from the University of Houston with a passion for building things close to the metal. My work spans systems programming — including a Python interpreter built in C++ — to full-stack web applications. I care about writing clean, efficient code and understanding how things work under the hood. As a side, I like to make games. Currently pursuing my MS in Software Engineering at UHCL and looking for SWE internships where I can contribute and keep growing.</p>
-            </div>
-            <div class="about-profile">
-                <img id="about-img"src="assets/images/me.jpg" alt="A photo of me">
-                <h2 id="my-name">Bao Khoi Bui</h2>
-                <div class="my-socials">
-                    <a href="mailto:khoibui0224@gmail.com" aria-label="Email" title="Email">
-                        <img src="assets/icons/mail.svg" alt="Email icon">
-                    </a>
-                    <a href="https://github.com/baokbui" aria-label="Github" title="GitHub" target="_blank">
-                        <img src="assets/icons/github.svg" alt="GitHub icon">
-                    </a>
-                    <a href="https://linkedin.com/in/baokbui" aria-label="LinkedIn" title="LinkedIn" target="_blank">
-                        <img src="assets/icons/linkedin.svg" alt="LinkedIn icon">
-                    </a>
-                    <a href="https://instagram.com/k_bui0224" aria-label="Instagram" title="Instagram" target="_blank">
-                        <img src="assets/icons/instagram.svg" alt="Instagram icon">
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- EDUCATION, TECH STACK, CERTIFICATIONS, GITHUB ACTIVITY -->
-        <section class="edu-tech-cert" id="edu-tech-cert">
-            <div class="edu-tech">
-                <div class="education">
-                    <h2>Education</h2>
-                    <div class="degree">
-                        <img src="assets/icons/education.svg">
-                        <p>MS Software Engineering</p>
-                    </div>
-                    <p class="school">University of Houston - Clear Lake</p>
-                    <div class="degree">
-                        <img src="assets/icons/education.svg">
-                        <p>BS Computer Science</p>
-                    </div>
-                    <p class="school">University of Houston</p>
-                </div>
-                <div class="tech">
-                    <h2>Tech Stack</h2>
-                    <div class="languages">
-                        <span>Languages:</span>
-                        <img src="assets/icons/cplusplus.svg" title="C++" aria-label="C++">
-                        <img src="assets/icons/javascript.svg" title="Javascript" aria-label="Javascript">
-                        <img src="assets/icons/lua.svg" title="Lua" aria-label="Lua">
-                        <img src="assets/icons/python.svg" title="Python" aria-label="Python">
-                        <img src="assets/icons/r.svg" title="R" aria-label="R">
-                        <img src="assets/icons/sql.svg" title="SQL" aria-label="SQL">
-                    </div>
-                    <div class="frontend-backend">
-                        <span>Frontend/Backend:</span>
-                        <img src="assets/icons/html.svg" title="HTML" aria-label="HTML">
-                        <img src="assets/icons/css.svg" title="CSS" aria-label="CSS">
-                        <img src="assets/icons/nodejs.svg" title="Node.js" aria-label="Node.js">
-                    </div>
-                    <div class="data-tools">
-                        <span>Data/Tools:</span>
-                        <img src="assets/icons/numpy.svg" title="Numpy", aria-label="Numpy">
-                        <img src="assets/icons/pandas.svg" title="Pandas", aria-label="Pandas">
-                        <img src="assets/icons/matplotlib.svg" title="Matplotlib", aria-label="Matplotlib">
-                        <img src="assets/icons/scikit-learn.svg" title="Scikit-learn", aria-label="Scikit-learn">
-                        <img src="assets/icons/git.svg" title="Git" aria-label="Git">
-                        <img src="assets/icons/jupyter.svg" title="Jupyter" aria-label="Jupyter">
-                        <img src="assets/icons/vscode.svg" title="VS Code" aria-label="VS Code">
-                        <img src="assets/icons/pgsql.svg" title="PostgreSQL" aria-label="PostgreSQL">
-                    </div>
-                </div>
-            </div>
-            <div class="cert-github">
-                <div class="certifications">
-                    <h2>Certifications</h2>
-                    <div class="cert-item">
-                        <img src="assets/icons/google.svg">
-                        <a href="https://coursera.org/share/595176561e572baa4eb5af820d548d08" target="_blank" title="Google AI Essentials">Google AI Essentials</a>
-                    </div>
-                    <p class="cert-issuer">Google</p>
-                    <div class="cert-item">
-                        <img src="assets/icons/googlecloud.svg">
-                        <a href="https://coursera.org/share/5824336ead69abfb252aeec028761ea1" target="_blank" title="Introduction to Generative AI">Introduction to Generative AI</a>
-                    </div>
-                    <p class="cert-issuer">Google Cloud</p>
-                    <div class="cert-item">
-                        <img src="assets/icons/ibm.svg">
-                        <div class="multi-cert">
-                            <a href="https://www.credly.com/badges/fdab68fb-9f73-47ea-85b1-64197aebba50/public_url" target="_blank" title="Web Development Fundamentals">Web Development Fundamentals</a>
-                            <a href="https://coursera.org/share/7869cd90f1eafd8d7d01de385f0da3c6" target="_blank" title="Developing Back-End Apps with Node.js and Express">Developing Back-End Apps with Node.js and Express</a>
-                            <a href="https://courses.cognitiveclass.ai/certificates/7398a22a354c4813a0b68793a84a82da" target="_blank" title="SQL and Relational Databases 101">SQL and Relational Databases 101</a>
-                        </div>
-                    </div>
-                    <p class="cert-issuer">IBM</p>
-                </div>
-                <div class="github-stats">
-                    <h2>GitHub Activity</h2>
-                    <img src="https://github-readme-stats.vercel.app/api?username=baokbui&show_icons=true&theme=dark&hide_border=true" alt="Github Stats">
-                </div>
-            </div>    
-        </section>
-
-        <!-- EXPERIENCE -->
-        <section class="experience-container" id="experience">
-            <h2>Experience</h2>
-            <div class="experience-list">
-                <!-- EXPERIENCE 1 -->
-                <div class="experience-card">
-                    <div class="experience-header">
-                        <h3>Computer Science & Mathematics Tutor</h3>
-                        <p class="experience-date">August 2022 - Present</p>
-                    </div>
-                    <p class="experience-company">San Jacinto College</p>
-                    <ul class="experience-description">
-                        <li>Tutored 20+ students per week in Python, Data Structures & Algorithms, Discrete Mathematics, and math courses from College Algebra to Calculus II, using Python in Visual Studio Code and Git for code reviews, which helped students improve their course pass rates</li>
-                        <li>Increased student engagement by 10% at the Student Success Center by designing and distributing reference materials covering key formulas, problem-solving strategies, and foundational CS concepts in Python and Discrete Mathematics</li>
-                        <li>Elevated student grades by 5% across College Algebra, Calculus, and Computer Science courses by collaborating with professors to develop targeted instructional strategies addressing common student misconceptions in both math and programming fundamentals</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- PROJECTS -->
-        <section class="projects-container" id="projects">
-            <h2>Projects</h2>
-            <div class="projects-grid">
-                <!-- PROJECT 1 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/p1img.jpg" alt="Portfolio Project Image">
-                    </div>
-                    <div class="project-content">
-                        <h3>Personal Portfolio</h3>
-                        <a href="https://github.com/baokbui/portfolio" target="_blank" class="project-github-link">GitHub</a>
-                        <p class="project-description">A showcase about myself, my skills, experiences, and projects. You're looking at it right now! Technologies used: HTML, CSS, JavaScript</p>
-                    </div>
-                </div>
-
-                <!-- PROJECT 2 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/p2img.jpg" alt="Bookmark Manager">
-                    </div>
-                    <div class="project-content">
-                        <h3>Bookmark Manager</h3>
-                        <a href="https://github.com/baokbui/bookmark-manager" target="_blank" class="project-github-link">GitHub</a>
-                        <p class="project-description">In Progress - Manage and keep track of your favorite shows, movies, books, and more with this simple bookmark manager.</p>
-                    </div>
-                </div>
-
-                <!-- PROJECT 3 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/p3img.jpg" alt="Virtual Voice Assistant">
-                    </div>
-                    <div class="project-content">
-                        <h3>Virtual Voice Assistant</h3>
-                        <a href="https://github.com/baokbui/virtualVoiceAssistant" target="_blank" class="project-github-link">GitHub</a>
-                        <p class="project-description">A virtual voice assistant that can understand and respond to voice commands. Technologies used: Python, ElevenLabs</p>
-                    </div>
-                </div>
-
-                <!-- PROJECT 4 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/p4img.jpg" alt="Fuel Quote System">
-                    </div>
-                    <div class="project-content">
-                        <h3>Fuel Quote System</h3>
-                        <a href="https://github.com/baokbui/Fuel-App" target="_blank" class="project-github-link">GitHub</a>
-                        <p class="project-description">A system for managing fuel delivery quotes. Users can register, complete a profile, request fuel quotes with dynamic pricing, and view their order history. Technologies used: HTML, CSS, JavaScript, Node.js, Express.js, PostgreSQL</p>
-                    </div>
-                </div>
-
-                <!-- PROJECT 5 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/p5img.jpg" alt="Python Interpreter">
-                    </div>
-                    <div class="project-content">
-                        <h3>Python Interpreter</h3>
-                        <a href="https://github.com/baokbui/python-interpreter" target="_blank" class="project-github-link">GitHub</a>
-                        <p class="project-description">A simple Python interpreter implemented in C++. Allows users to write and execute Python code using a C++ compiler. Technologies used: C++</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="contact-container" id="contact">
-            <h2>Contact Me</h2>
-            <form id="contact-form">
-                <div class="name-field">
-                    <div class="first-name">
-                        <label for="firstname">First Name *</label>
-                        <input type="text" id="firstname" name="first" placeholder="Khoi" required>
-                    </div>
-                    <div class="last-name">
-                        <label for="lastname">Last Name *</label>
-                        <input type="text" id="lastname" name="last" placeholder="Bui" required>
-                    </div>
-                </div>
-
-                <label for="email">Email *</label>
-                <input type="email" id="email" name="email" placeholder="khoibui0224@example.com" required>
-
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
-
-                <button id="button" type="submit">Send Message</button>
-            </form>
-        </section>
-    </body>
-</html>
+<span>def</span> square(n):
+    <span>return</span> n * n
+print(square(7))
+<strong>› 49</strong></pre></div>
+<div class="body"><h3>MyPython</h3><sub>C++ · Interpreter design</sub><p>I built a Python interpreter in C++ with a recursive descent parser. It walks a syntax tree to evaluate expressions and resolves variables across nested function calls.</p>
+<footer><button data-demo="python">Try example →</button><a href="https://github.com/baokbui/Python-Interpreter">Source ↗</a></footer></div>
+</article>
+<article>
+<div class="art farm" aria-hidden="true"><div id="lawn"></div></div>
+<div class="body"><h3>Defend Your Monster Farm</h3><sub>DYMF · Roblox · Luau · Rojo</sub><p>I built a tower defense game with server-side combat. Each unit has its own attacks, cooldowns and upgrades, all managed by a shared set of gameplay systems.</p>
+<footer><button data-demo="farm">Play mini demo →</button><small>Private repo</small></footer></div>
+</article>
+<article>
+<div class="art fuel"><div><b>Fuel Quote</b><hr>Delivery volume <strong>1,200 gal</strong><br>Price per gallon <strong>$1.70</strong><hr>Total <strong>$2,040.00</strong></div></div>
+<div class="body"><h3>Fuel Quote System</h3><sub>Node.js · Express · PostgreSQL</sub><p>I built a full-stack app that prices deliveries by location, volume and order history. Jest and Supertest cover 82% of the code, including authentication and database errors.</p>
+<footer><a href="https://github.com/baokbui/Fuel-App">View source ↗</a></footer></div>
+</article>
+</div>
+<h3 class="more">More projects</h3>
+<div class="pair">
+<a href="https://github.com/baokbui/Scheduling-Algo"><h3>Multiprocessor Scheduling ↗</h3>Compared D_EDF, HEFT and CPOP on heterogeneous processors, measuring load balance, speedup and efficiency.</a>
+<a href="https://github.com/baokbui/Superstore-Data-Analysis"><h3>Superstore Sales Analysis ↗</h3>Used pandas and SQLite to organize sales records and built interactive Plotly charts to compare regions and product categories.</a>
+</div></section>
+<div class="experience-band">
+<section class="wrap" id="experience"><h2>Experience<em>.</em></h2>
+<div class="row"><h3>Computer Science &amp; Mathematics Tutor</h3>Aug 2022 – Present</div>
+<em>San Jacinto College</em>
+<ul><li>Tutor 20+ students weekly in Python, algorithms, data structures and math through Calculus II.</li><li>Created programming and math reference guides that increased student engagement by 10%.</li><li>Worked with faculty to address common misconceptions and improve grades by 5%.</li></ul></section>
+</div>
+<section class="wrap" id="skills"><h2>Technical skills<em>.</em></h2>
+<div class="grid"><div><h3>Languages</h3>C++, Python, JavaScript, Luau, SQL, R</div><div><h3>Web &amp; databases</h3>HTML, CSS, Node.js, Express, PostgreSQL</div><div><h3>Tools &amp; data</h3>Git, Jupyter, NumPy, pandas, Matplotlib, scikit-learn</div></div>
+<div class="pair"><div><h3>Education</h3><p>M.S. Software Engineering · In progress<br>University of Houston–Clear Lake</p>B.S. Computer Science · Minor in Mathematics<br>University of Houston</div>
+<div class="cert"><h3>Certifications</h3>
+<a href="https://coursera.org/share/595176561e572baa4eb5af820d548d08" target="_blank" title="Google AI Essentials">Google AI Essentials</a>
+<a href="https://coursera.org/share/5824336ead69abfb252aeec028761ea1" target="_blank" title="Introduction to Generative AI">Introduction to Generative AI</a>
+<a href="https://www.credly.com/badges/fdab68fb-9f73-47ea-85b1-64197aebba50/public_url" target="_blank" title="Web Development Fundamentals">Web Development Fundamentals</a>
+<a href="https://coursera.org/share/7869cd90f1eafd8d7d01de385f0da3c6" target="_blank" title="Developing Back-End Apps with Node.js and Express">Developing Back-End Apps with Node.js and Express</a>
+<a href="https://courses.cognitiveclass.ai/certificates/7398a22a354c4813a0b68793a84a82da" target="_blank" title="SQL and Relational Databases 101">SQL and Relational Databases 101</a>
+</div></div></section>
+<section class="wrap pair" id="contact"><div><h2>Get in touch<em>.</em></h2><p>Have an internship opportunity or a project in mind?</p><a href="mailto:khoibui0224@gmail.com">khoibui0224@gmail.com ↗</a></div>
+<form id="contact-form"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input type="email" autocomplete="email" name="email" required></label><label>Message<textarea name="message" rows="4" required></textarea></label><button class="primary" type="submit">Send message ↗</button><output role="status"></output></form></section>
+</main>
+<dialog aria-labelledby="title"><button aria-label="Close" id="close">×</button><h3 id="title"></h3><div id="demo"></div></dialog>
+</body></html>
